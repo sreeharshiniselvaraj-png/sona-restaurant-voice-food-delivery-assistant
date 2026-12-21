@@ -18,5 +18,10 @@ export function createLesson8Router() {
     res.json(summary);
   });
 
+  router.post('/run', (_req, res) => {
+    const summary = defaultLesson8Evaluator.runEvaluation();
+    res.json(summary);
+  });
+
   return router;
 }
