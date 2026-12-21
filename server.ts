@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer as createViteServer } from 'vite';
 import { createLesson7Router } from './src/lesson7/routes';
+import { createLesson8Router } from './src/lesson8/routes';
 
 dotenv.config();
 
@@ -36,6 +37,9 @@ async function startServer() {
 
   // Mount isolated Lesson 7 API module.
   app.use('/api/lesson7', createLesson7Router());
+
+  // Mount isolated Lesson 8 evaluation module.
+  app.use('/api/lesson8', createLesson8Router());
 
   // Basic health endpoint without exposing secrets or environment dumps.
   app.get('/api/health', (_req, res) => {

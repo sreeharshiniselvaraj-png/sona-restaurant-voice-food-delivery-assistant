@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "test:lesson7": "tsx src/lesson7/lesson7.test.ts"
+    "test:lesson7": "tsx src/lesson7/lesson7.test.ts",
+    "test:lesson8": "tsx src/lesson8/eval.test.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
