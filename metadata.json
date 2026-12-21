@@ -1,0 +1,6 @@
+{
+  "name": "Voice Architecture Lab — Lesson 7: Sona Restaurant Assistant",
+  "description": "Interactive Voice Architecture Lab teaching client delegation with the Sona Restaurant South Indian food delivery workflow running in safe local simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
